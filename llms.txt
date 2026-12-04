@@ -1,0 +1,34 @@
+# FormFit
+
+> FormFit makes a photo, signature or document fit the exact rules of online application forms (exact pixels and a KB range) with zero uploads. It is open source, works offline, and every step runs in the browser. Live at https://formfit-lilac.vercel.app
+
+## What it does
+
+Indian exam, job and admission forms (SSC, UPSC, IBPS, SBI, railways, NTA) reject uploads that miss a narrow file-size range or exact pixel dimensions: a phone photo is 2 to 5 MB where the form allows 20 to 50 KB, and a signature compressed under a 10 KB minimum fails too. FormFit fits the whole range, not just the ceiling, so applicants do not have to upload identity documents to unknown compressor websites or hand copies to a cyber cafe.
+
+## Key features
+
+- Fits a KB range, not just a maximum: it finds the highest JPEG quality under the maximum, then pads with a JPEG comment segment to sit mid-range if the file lands under the minimum. The picture never changes, only the file weight
+- Exact pixels: center-crop and resize to the dimensions a notice specifies, with one-tap presets for common exams and a Custom mode
+- Documents to PDF under a limit: photograph each page and get one PDF built to fit 200 KB, 300 KB, 500 KB or 1 MB portal limits
+- Zero upload, verifiably: everything runs in the browser with the Canvas API, there is no server side, and this repository is the whole product
+- Works offline as a PWA after the first visit. No account, no ads, no watermark
+
+## Who it is for
+
+Exam, job and admission applicants in India who need a photo, signature or document to pass a form's upload rules without giving their documents to a third party.
+
+## Tech stack
+
+JavaScript, browser Canvas API, PWA. License: MIT.
+
+## Links
+
+- Repository: https://github.com/RahilSahu/formfit
+- Live app: https://formfit-lilac.vercel.app
+
+## Author
+Rahil Sahu, Penetration Tester and Application Security Engineer (4.8 years, TeamLease RegTech). Expertise: application security, VAPT, cloud security (AWS and Azure), AI security and LLM security, API security, OWASP.
+- Portfolio: https://rahilsahu-portfolio.netlify.app
+- GitHub: https://github.com/RahilSahu
+- LinkedIn: https://www.linkedin.com/in/rahilsahu
